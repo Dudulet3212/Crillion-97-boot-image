@@ -1,0 +1,274 @@
+"
+"
+"
+ Ú"∞CRILLION '97
+"
+"by Pedro Ortega
+"November 1997
+"
+"Game-Music found on the net
+"and can be freely distributed.
+"
+"±Keys for Help:
+"
+"±LEFT  - previos page
+"±RIGHT - next    page
+"±ESC   - quit    help
+"
+"~"
+"¥The object of Crillion is
+"to break all color-blocks
+"to complete the level.
+"
+"For this, Crillion must have
+"the same color as the block.
+"
+"±COLOR-BLOCKS:
+"
+*d"∞Color Block
+"
+"¥This block dissapears by your
+"touch with the same color.
+"
+*k"∞Double Block
+"
+"¥Must be hit two times to be
+"destroyed.
+"~"
+*r"∞Broken Block
+"
+"¥Crillion won't rebound on it.
+"Break it like the others.
+"
+*∆"∞'?'-Block
+"
+"¥Will dessapear when hit with
+"its secret color.
+"
+"±OTHER BLOCKS:
+"
+"¥These blocks are very diffe-
+"rent: some will help you, 
+"others will only disturb
+"you.
+"~"
+"
+*"∞Color Change
+"
+"¥Changes Crillion's color.
+"
+*z"∞Skull
+"
+"¥These are dangerous by a
+"touch with the same color.
+"Never touch the Black ones.
+"
+*á"∞'!'-Block
+"
+"¥Only lets you pass with the
+"same color.
+"~"
+"
+*à"∞Treasure
+"
+"¥Contains extras.
+"
+*è"∞ON-OFF Block
+"
+"¥Opens/closes the doors
+"with the same color.
+"Black blocks can be opened
+"with all colors.
+"
+*™"∞Door block
+"
+"¥Can be opened/closed.
+"~"
+"
+*Õ"∞Pipe
+"
+"¥Can be passed only in the
+"arrow's direction.
+"
+*…"∞Ventilator
+"
+"¥Difficults Crillion's  
+"control.
+"
+*—"∞Mutation Block
+"
+"¥Changes all the blocks'
+"colors into another one.
+"~"
+"
+*ÿ"∞Roullette
+"
+"¥If hit by its main color
+"changes all blocks of
+"the current level.
+"
+*ﬁ"∞Invisible Block
+"
+"¥It's invisible, but it's
+"still a block.
+"~"
+"
+"±EXTRAS:
+"
+"
+*‡"∞Coins
+"
+"¥Hundred points gives you an
+"extra life. There are also
+"5-coin-purses.
+"
+*‰"∞Fruits
+"
+"¥Gives from 100 to 700 points.
+"
+*Î"∞Clock
+"
+"¥15 extra seconds.
+"~"
+"
+*Ï"∞Extra life
+"
+"¥Gives you an extra life.
+"
+*"∞Warp
+"
+"¥Warps you to another level.
+"~"
+"
+"±ENEMIES
+"
+ Œ"∞Yeti
+"
+"¥Very stupid.
+"100 points.
+"
+ ’"∞Bat
+"
+"¥Flyes around.
+"200 points.
+"
+ ‹"∞Goblyn
+"
+"¥Can climb.
+"300 points.
+"~"
+"
+ „"∞Monster Block
+"
+"¥Seems like a normal block.
+"400 points.
+"
+ Í"∞Druuj
+"
+"¥The Druuj is very dangerous.
+"500 points.
+"
+"
+"The enemies must be hit with
+"the same color to knock them
+"out. 
+"~"
+"
+"
+"±CONTROLS:
+"
+"¥
+"left  - left  arrow
+"right - right arrow
+"
+"Perhaps It will support
+"joysticks (someday)...
+"≤
+"Backspace - Retry level
+"P         - Pauses game
+"ESC       - Quit   game
+"~"
+"
+"±SCORE:
+"
+"¥
+"Almost al blocks will increa-
+"se your score by a hit or
+"activation.
+"
+"You'll receive also 50 points
+"for each remaining second at
+"the end of a level.
+"
+"... and there is a bonus that
+"increases with the level.
+"~"
+"
+"
+"±PASSWORDS:
+"
+"¥
+"You'll receive a password
+"every five levels.
+"
+"Write them down. Start
+"your next game directly
+"in the level that belongs
+"the password.
+"
+"Just enter the game at
+"the 'password' option.
+"~"
+"
+"±CREDITS:
+"
+"
+"≤Design and programming
+"¥Pedro Ortega
+"
+"
+"≤Allegro Library
+"¥Shawn Hargreaves
+"
+"≤C-Compiler DJGPP
+"¥DJ Delorie
+"
+"≤Beta-Testing
+"¥Paulina Ortega
+"~"
+"
+"
+"±THANKS A LOT TO:
+"
+"¥Shawn Hargreaves + DJ Delorie
+"without their efforts nothing
+"of this had been possible.
+"
+"To my family to bear the hours
+"I spend on the computer
+"(just 15 minutes more...)
+"
+"...and to my sister Paulina,
+"who made almost all levels,
+"beta-tested the game and
+"apported a lot of new ideas.
+"~"
+"
+"E-Mail: pedro@ortega.cl
+"
+"¥Error reports, comments,
+"ideas, or a simple "hi!"
+"are welcome!
+"~"
+"
+"
+"
+"¥Please join this game with
+"your friends, parents, dog
+"and ...
+"
+"≤...ENJOY IT!
+"
+"Thanks a lot.
+"
+"∞                   Pedro 1997.
