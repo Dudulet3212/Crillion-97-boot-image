@@ -1,3 +1,5 @@
+Go to releases, type /releases at the end of the address bar in browser (btw thats not my readme and i dont know how to delete it)
+
 # sd - shutdown
 
 A small shutdown utility for MS-DOS.
